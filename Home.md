@@ -1,5 +1,5 @@
 
-A web application that uses the Youtube Data API to pull the most viewed/popular videos for a category or keyword. 
+YouTOP is a web application that uses the Youtube Data API to pull the most viewed/popular videos for a category or keyword. 
 
 The goal for this app was to learn about technologies such as AngularJS and Spring MVC.
 
