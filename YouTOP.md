@@ -14,5 +14,5 @@ The goal for this app was to learn about technologies such as AngularJS and Spri
 ![](https://github.com/Guillermo--/YouTOP/blob/master/YouTOP/src/screenshots/Landing_V1.PNG)
 Landing
 
-https://github.com/Guillermo--/YouTOP/blob/master/YouTOP/src/screenshots/Main_V1.PNG
+![](https://github.com/Guillermo--/YouTOP/blob/master/YouTOP/src/screenshots/Main_V1.PNG)
 Main
